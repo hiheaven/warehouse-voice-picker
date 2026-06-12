@@ -1,0 +1,94 @@
+.wvp-box {
+    max-width: 760px;
+    padding: 18px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.wvp-controls {
+    margin: 10px 0;
+}
+
+#wvp-command {
+    width: 100%;
+    min-height: 90px;
+    font-size: 18px;
+    padding: 10px;
+    margin: 8px 0 10px;
+    box-sizing: border-box;
+}
+
+#wvp-process,
+#wvp-clear,
+#wvp-export,
+#wvp-listen,
+#wvp-stop,
+.wvp-remove {
+    padding: 10px 14px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+#wvp-status {
+    margin: 12px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.wvp-success {
+    padding: 12px;
+    background: #e7f7e7;
+    border: 1px solid #9bd39b;
+    margin-top: 10px;
+    border-radius: 4px;
+}
+
+.wvp-error {
+    padding: 12px;
+    background: #fdeaea;
+    border: 1px solid #e0a0a0;
+    margin-top: 10px;
+    border-radius: 4px;
+}
+
+.wvp-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.wvp-table th,
+.wvp-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.wvp-table th {
+    background: #f5f5f5;
+    text-align: left;
+}
+
+.wvp-qty {
+    width: 70px;
+}
+
+@media (max-width: 600px) {
+    .wvp-box {
+        padding: 12px;
+    }
+
+    #wvp-process,
+    #wvp-clear,
+    #wvp-export,
+    #wvp-listen,
+    #wvp-stop {
+        display: block;
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    .wvp-table {
+        font-size: 13px;
+    }
+}
